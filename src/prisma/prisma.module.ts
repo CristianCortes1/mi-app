@@ -4,6 +4,6 @@ import { PrismaService } from './prisma.service';
 @Global()
 @Module({
     providers: [PrismaService],
-    exports: [PrismaService], // ← lo vuelve accesible desde cualquier módulo
+    exports: [PrismaService],
 })
 export class PrismaModule {}
